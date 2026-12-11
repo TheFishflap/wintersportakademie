@@ -1,0 +1,3 @@
+# Diese Seite soll bewusst NICHT in Suchmaschinen auftauchen.
+User-agent: *
+Disallow: /
